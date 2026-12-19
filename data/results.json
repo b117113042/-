@@ -1,0 +1,271 @@
+{
+  "sample_count": 102,
+  "otu_count": 12827,
+  "train_count": 65,
+  "test_count": 20,
+  "cv_accuracy": 0.8482,
+  "permanova_p": 0.002,
+  "dispersion_p": 0.421,
+  "differential": [
+    {
+      "genus": "Campylobacter",
+      "control": 0.0018,
+      "t2dm": 0.0006,
+      "p": 0.001,
+      "q": 0.226,
+      "_row": "Campylobacter"
+    },
+    {
+      "genus": "Butyricicoccus",
+      "control": 0.0394,
+      "t2dm": 0.1233,
+      "p": 0.0011,
+      "q": 0.226,
+      "_row": "Butyricicoccus"
+    },
+    {
+      "genus": "Klebsiella",
+      "control": 0.0153,
+      "t2dm": 0.074,
+      "p": 0.0013,
+      "q": 0.226,
+      "_row": "Klebsiella"
+    },
+    {
+      "genus": "Escherichia",
+      "control": 0.9132,
+      "t2dm": 4.1799,
+      "p": 0.0032,
+      "q": 0.3278,
+      "_row": "Escherichia"
+    },
+    {
+      "genus": "Sodalis",
+      "control": 0.0042,
+      "t2dm": 0.0162,
+      "p": 0.0036,
+      "q": 0.3278,
+      "_row": "Sodalis"
+    },
+    {
+      "genus": "Haemophilus",
+      "control": 0.1594,
+      "t2dm": 0.1094,
+      "p": 0.0047,
+      "q": 0.3278,
+      "_row": "Haemophilus"
+    },
+    {
+      "genus": "Thermus",
+      "control": 0.0063,
+      "t2dm": 0.0206,
+      "p": 0.0051,
+      "q": 0.3278,
+      "_row": "Thermus"
+    },
+    {
+      "genus": "Slackia",
+      "control": 0.005,
+      "t2dm": 0.0092,
+      "p": 0.0051,
+      "q": 0.3278,
+      "_row": "Slackia"
+    },
+    {
+      "genus": "Aggregatibacter",
+      "control": 0.0072,
+      "t2dm": 0.0074,
+      "p": 0.0061,
+      "q": 0.3278,
+      "_row": "Aggregatibacter"
+    },
+    {
+      "genus": "Anaerovibrio",
+      "control": 0.2191,
+      "t2dm": 0,
+      "p": 0.0064,
+      "q": 0.3278,
+      "_row": "Anaerovibrio"
+    },
+    {
+      "genus": "Megasphaera",
+      "control": 2.5209,
+      "t2dm": 7.4776,
+      "p": 0.0068,
+      "q": 0.3278,
+      "_row": "Megasphaera"
+    },
+    {
+      "genus": "Pseudomonas",
+      "control": 0.0775,
+      "t2dm": 0.1288,
+      "p": 0.0074,
+      "q": 0.3278,
+      "_row": "Pseudomonas"
+    },
+    {
+      "genus": "Pseudoalteromonas",
+      "control": 0.0189,
+      "t2dm": 0.0283,
+      "p": 0.009,
+      "q": 0.3698,
+      "_row": "Pseudoalteromonas"
+    },
+    {
+      "genus": "Hydrogenophaga",
+      "control": 0.046,
+      "t2dm": 0.0587,
+      "p": 0.0112,
+      "q": 0.3998,
+      "_row": "Hydrogenophaga"
+    },
+    {
+      "genus": "Variovorax",
+      "control": 0.0125,
+      "t2dm": 0.024,
+      "p": 0.0114,
+      "q": 0.3998,
+      "_row": "Variovorax"
+    }
+  ],
+  "feature_count": 536,
+  "model_feature_count": 25,
+  "group_counts": {
+    "ND": 35,
+    "PreDMs": 17,
+    "NewDMs": 11,
+    "KnownDMs": 39
+  },
+  "top_abundance": [
+    {
+      "genus": "Prevotella",
+      "mean": 40.7311
+    },
+    {
+      "genus": "Bacteroides",
+      "mean": 11.4507
+    },
+    {
+      "genus": "Unclassified",
+      "mean": 8.8044
+    },
+    {
+      "genus": "Megasphaera",
+      "mean": 5.4962
+    },
+    {
+      "genus": "Bifidobacterium",
+      "mean": 3.745
+    },
+    {
+      "genus": "Akkermansia",
+      "mean": 3.5943
+    },
+    {
+      "genus": "Escherichia",
+      "mean": 2.454
+    },
+    {
+      "genus": "Dialister",
+      "mean": 2.4419
+    },
+    {
+      "genus": "Faecalibacterium",
+      "mean": 2.3496
+    },
+    {
+      "genus": "Sutterella",
+      "mean": 1.9562
+    }
+  ],
+  "alpha_diversity": [
+    {
+      "group": "ND",
+      "mean": 3.5321,
+      "sd": 0.7458
+    },
+    {
+      "group": "PreDMs",
+      "mean": 3.6372,
+      "sd": 0.5606
+    },
+    {
+      "group": "NewDMs",
+      "mean": 3.4908,
+      "sd": 0.6092
+    },
+    {
+      "group": "KnownDMs",
+      "mean": 3.9872,
+      "sd": 0.7149
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8,
+    "sensitivity": 1,
+    "specificity": 0.5,
+    "auc": 0.8854
+  },
+  "importance": [
+    {
+      "feature": "Sutterella",
+      "value": 3.489
+    },
+    {
+      "feature": "Akkermansia",
+      "value": 3.0535
+    },
+    {
+      "feature": "Acidaminococcus",
+      "value": 2.2766
+    },
+    {
+      "feature": "Escherichia",
+      "value": 1.9956
+    },
+    {
+      "feature": "Prevotella",
+      "value": 1.7036
+    },
+    {
+      "feature": "Megasphaera",
+      "value": 1.6961
+    },
+    {
+      "feature": "Dialister",
+      "value": 1.6245
+    },
+    {
+      "feature": "Blautia",
+      "value": 1.181
+    },
+    {
+      "feature": "Bifidobacterium",
+      "value": 1.1359
+    },
+    {
+      "feature": "Faecalibacterium",
+      "value": 1.1267
+    },
+    {
+      "feature": "Bacteroides",
+      "value": 1.0102
+    },
+    {
+      "feature": "Oscillospira",
+      "value": 0.9829
+    },
+    {
+      "feature": "Parabacteroides",
+      "value": 0.9799
+    },
+    {
+      "feature": "Ruminococcus",
+      "value": 0.9389
+    },
+    {
+      "feature": "Coprococcus",
+      "value": 0.8789
+    }
+  ]
+}
